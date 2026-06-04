@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Personal config & runtime state — never commit
+config.json
+*_config.json
+*.log
+*.err
+debug.txt
+bulk.txt
+
+# Local caches / downloaded data
+data/cache/
+data/history/
+data/**/*.json
+
+# Windows shell integration & shortcuts
+desktop.ini
+*.lnk
+folderico-*.ico
+
+# Editor / assistant local settings
+.claude/
+.idea/
+.vscode/
